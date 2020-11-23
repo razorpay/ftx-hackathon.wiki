@@ -1,0 +1,1 @@
+Have Questions? [Join us on Slack](https://join.slack.com/t/ftxhackathon/shared_invite/zt-j1s665id-t~jnfWXToFDuFl8fkyf_xA) in the `#help` channel.
