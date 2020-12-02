@@ -12,7 +12,7 @@
 4. The cash prize will be split among winners
 
 ## Eligibility
-- The Hackathon is open to any Indian national
+- The Hackathon is open to any Indian national with a valid bank account
 
 ## Timing
 - First commit must be after 12noon on 10th December 2020
@@ -32,14 +32,15 @@
 - **Licence** : Must have an acceptable license policy in terms applicable usage. 
 - **Communication** : A well written README and video demo are important. These will determine the first round of elimination. Before your code is reviewed, the quality of your README will be. Please be concise in explaining what your project does, how to install it, test it, and use it. Similarly, write concise and meaningful commit messages that show the progression of the project.
 - **Completeness** : The product/application should be complete and working. If hosted on a cloud platform, please provide appropriate links as part of the submission. If its a desktop app, that needs to be installed, please ensure all of this is mentioned as part of the README(with specific instructions on the operating system / hardware etc)
-- ** Design and Asthetics** : If you are creating a user interface as part of your product, try and ensure that they are clean, modern, and usable.
-- **Timeframe **: The project must be reasonably built within the given timeframe. The judgement of the jury will be final in this.
+- **Design and Asthetics** : If you are creating a user interface as part of your product, try and ensure that they are clean, modern, and usable.
+- **Timeframe**: The project must be reasonably built within the given timeframe. The judgement of the jury will be final in this.
 - **Acknowledgement/Credits**:  If you are using existing code, make sure you credit it. If the third party source has certain licensing requirements which is either broken by your license or is not respected, the submission may be disqualified
 
 ## How to Participate
 Please refer to the [Application Process](https://github.com/razorpay/ftx-hackathon/wiki/Application-Process) for details
 
 ## Prizes
-
-
+- The total prize money will be divided among the best projects.
+- The number of projects to be awarded and amount to be given will be decided by the judges based on the depth and quality of the projects.
+- Money will be transferred to the winners individually via bank transfers within India. The recipients will need to furnish a copy of their PAN for TDS and tax documentation.(@nemo verify this, please)
 
