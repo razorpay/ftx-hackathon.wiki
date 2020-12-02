@@ -19,7 +19,27 @@
 - Last commit before 12Noon on 12th December 2020    
 - Video should be uploaded and linked before 12Noon on 12th December 2020
 
+## What you should work on
+- A new product idea that uses Razorpay APIs at its core
+- An alternative to an existing product/service using Razorpay APIs at its core
+- Extending and improving an existing Razorpay APIs, SDKs or integrations and plugins(e.g. Can we power interesting payment analytics solutions on razorpay magento integration) (@nemo, please check if this is even acceptable)
 
+## What you should not work on
+- Something that has very little significance with the fintech space or doesn't use Razorpay APIs
+- Yet another integration of the same kind(e.g. doing an integration for magento with razorpay APIs in a different way. That already exists)
+
+## Evaluation
+- **Licence** : Must have an acceptable license policy in terms applicable usage. 
+- **Communication** : A well written README and video demo are important. These will determine the first round of elimination. Before your code is reviewed, the quality of your README will be. Please be concise in explaining what your project does, how to install it, test it, and use it. Similarly, write concise and meaningful commit messages that show the progression of the project.
+- **Completeness** : The product/application should be complete and working. If hosted on a cloud platform, please provide appropriate links as part of the submission. If its a desktop app, that needs to be installed, please ensure all of this is mentioned as part of the README(with specific instructions on the operating system / hardware etc)
+- ** Design and Asthetics** : If you are creating a user interface as part of your product, try and ensure that they are clean, modern, and usable.
+- **Timeframe **: The project must be reasonably built within the given timeframe. The judgement of the jury will be final in this.
+- **Acknowledgement/Credits**:  If you are using existing code, make sure you credit it. If the third party source has certain licensing requirements which is either broken by your license or is not respected, the submission may be disqualified
+
+## How to Participate
+Please refer to the [Application Process](https://github.com/razorpay/ftx-hackathon/wiki/Application-Process) for details
+
+## Prizes
 
 
 
