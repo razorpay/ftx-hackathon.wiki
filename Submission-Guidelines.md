@@ -1,5 +1,5 @@
 ## Why Participate
-1. Win upto 1.5L in Cash(Per Team) - 2L, 1, 50
+1. Win upto 2L in Cash(Per Team)
 2. Build your personal brand and reputation
 3. Get recognized by potential recruiters and investors
 4. Build amazing product ideas in the fintech space
