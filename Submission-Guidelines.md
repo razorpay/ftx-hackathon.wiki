@@ -44,4 +44,7 @@ Please refer to the [Application Process](https://github.com/razorpay/ftx-hackat
 - The total prize money will be divided among the best projects.
 - The number of projects to be awarded and amount to be given will be decided by the judges based on the depth and quality of the projects.
 - Money will be transferred to the winners individually via bank transfers within India. The recipients will need to furnish a copy of their PAN for TDS and tax documentation.(@nemo verify this, please)
+- ** Hackathon Winner**: Cash prize of 200,000 INR.
+- **Second Prize** : Cash Prize of 100,000 INR
+- **Third Prize**: Cash Prize of 50,000 INR
 
