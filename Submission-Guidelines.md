@@ -31,7 +31,7 @@
 
 ## Evaluation
 - **Licence** : Must have an acceptable license policy in terms applicable usage. 
-- **Communication** : A well written README and video demo are important. These will determine the first round of elimination. Before your code is reviewed, the quality of your README will be. Please be concise in explaining what your project does, how to install it, test it, and use it. Similarly, write concise and meaningful commit messages that show the progression of the project.
+- **Communication** : A well written README and video demo are important. These will determine the first round of elimination. Before your code is reviewed, the quality of your README will be. Please be concise in explaining what your project does, how to install it, test it, and use it. Similarly, write concise and meaningful commit messages that show the progression of the project. Please ensure to restrict your video demo to not more than 5 mins/per submission.
 - **Completeness** : The product/application should be complete and working. If hosted on a cloud platform, please provide appropriate links as part of the submission. If its a desktop app, that needs to be installed, please ensure all of this is mentioned as part of the README(with specific instructions on the operating system / hardware etc)
 - **Design and Asthetics** : If you are creating a user interface as part of your product, try and ensure that they are clean, modern, and usable.
 - **Timeframe**: The project must be reasonably built within the given timeframe. The judgement of the jury will be final in this.
