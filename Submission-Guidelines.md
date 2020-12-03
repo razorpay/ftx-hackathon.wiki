@@ -15,9 +15,10 @@
 - The Hackathon is open to any Indian national with a valid bank account
 
 ## Timing
-- First commit must be after 12noon on 10th December 2020
-- Last commit before 12Noon on 12th December 2020    
+- First commit must be after 10th December 1830 IST, 2020
+- Last commit before 13th December 1200 IST, 2020    
 - Video should be uploaded and linked before 12Noon on 12th December 2020
+- For additional details, please check [FTX Dev Folio Link](https://ftx-hackathon.devfolio.co/)
 
 ## What you should work on
 - A new product idea that uses Razorpay APIs at its core
