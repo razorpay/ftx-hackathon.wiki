@@ -5,4 +5,4 @@
   - [[Judging Process]]
   - [[FAQ]]
   - [[Submission Guidelines]]
-  - [[Ideas]]
+  - [[Public Ideas]]
