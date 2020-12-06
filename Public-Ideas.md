@@ -6,5 +6,6 @@ Ideas list -
 - Simple Splitwise - ask people how much you are owed, now 
 - P2P lending using payments + payouts. 
 - razorpay + nfc android app(not sure if its already there)
+- digital piggy bank 
 
 Ideas final -
