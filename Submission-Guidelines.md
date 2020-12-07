@@ -14,6 +14,13 @@ No, there is no mandatory theme for the Hackathon - feel free to create anything
 
 Remember, the more innovative the idea - the better your chances of winning are.
 
+## Usage of past work
+
+We encourage you to submit projects only prepared in the duration of the hackathon.
+However, if you decide to submit projects consisting of re-used code, or re-submit a project that you have already submitted previously to any other hackathon, you are to disclose such previous use and its extent with the submission.
+
+If upon inspection, it is found that the project has re-used code that was not disclosed with the submission, the organizer may ask the participant to point out similarities and differences between the old and new work, and/or disqualify the submission from winning awards automatically.
+
 ## Submission related notes:
 
 1. Both hardware and software hacks are welcome.
