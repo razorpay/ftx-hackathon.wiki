@@ -5,7 +5,7 @@ This will be an online hackathon. The winning presentations will be live streame
 Yes. Our [Eligibility Criterion](https://github.com/razorpay/ftx-hackathon/wiki/Submission-Guidelines#eligibility) has an extremely low bar for allowing maximal participation. 
 
 ## What can I build?
-Anything centered around fintech and using razorpay's products/api's at its core are eligible. The goal of the hackathon is to engage with developers, understand the usage our our APIs and also make these better and more supportable and also look out for interesting product innovations.
+Anything centered around fintech and using Razorpay's products/APIs is eligible. The goal of the hackathon is to engage with developers, and let them create innovative products on top of our APIs. Do not restrict yourselves to just using the Razorpay APIs - feel free to create interesting mashups.
 
 ## Can I contribute to existing projects?
 Please refer to our [Submission Guidelines](https://github.com/razorpay/ftx-hackathon/wiki/Submission-Guidelines) in terms of acceptability criterion. 
