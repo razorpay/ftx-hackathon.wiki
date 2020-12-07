@@ -21,7 +21,7 @@ Welcome to the ftx-hackathon wiki! To join the hackathon, visit https://ftx-hack
 ## Timing
 - First commit must be after 10th December 1830 IST, 2020.
 - Last commit before 13th December 1200 IST, 2020.
-- Video should be uploaded and linked before 12pm on 12th December 2020.
+- Video should be uploaded and linked before 12pm on 13th December 2020.
 - For additional details, please check [ftx-hackathon.devfolio.co](https://ftx-hackathon.devfolio.co/).
 
 ## Submissions
