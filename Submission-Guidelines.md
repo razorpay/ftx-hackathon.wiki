@@ -14,6 +14,7 @@
 
 ## Eligibility
 - The Hackathon is open to any Indian national with a valid bank account.
+- In particular, we are looking for students, engineers, designers, and anyone who has interest in fintech.
 
 ## Timing
 - First commit must be after 10th December 1830 IST, 2020.
