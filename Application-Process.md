@@ -3,7 +3,7 @@ The hackathon is hosted on Devfolio at [ftx-hackathon.devfolio.co](https://ftx-h
 ## Before the Hackathon
 
 1. Make sure you've signed up for the [Hackathon](https://ftx-hackathon.devfolio.co/) as a 2-5 member team. Individual applications will be rejected.
-2. Read through the [Hackathon Wiki](https://github.com/razorpay/ftx-hackathon/wiki) and make sure you understand all the rules. If you have any questions, reach out to us on Slack.
+2. Read through the [Hackathon Wiki](https://github.com/razorpay/ftx-hackathon/wiki) and make sure you understand all the rules. If you have any questions, [reach out to us on Slack](https://join.slack.com/t/ftxhackathon/shared_invite/zt-j1s665id-t~jnfWXToFDuFl8fkyf_xA)
 
 ## During the Hackathon
 
