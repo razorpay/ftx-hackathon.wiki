@@ -39,13 +39,8 @@ No, there is no mandatory theme for the Hackathon - feel free to create anything
 Remember, the more innovative the idea - the better your chances of winning are.
 
 ## Evaluation
-- **Submission** : A well written submission and video demo are important. These will determine the first round of elimination. Before your demo is reviewed, the quality of your submission will be. Please be concise in explaining what your project does and how to use it. Please ensure to restrict your video demo to not more than 3 mins/per submission.
-- **Completeness** : The product/application should be complete and working. If hosted on a cloud platform, please provide appropriate links as part of the submission. If its a desktop app, that needs to be installed, please ensure all of this is mentioned as part of the submission (with specific instructions on the operating system / hardware etc).
-- **Design and Aesthetics** : If you are creating a user interface as part of your product, try and ensure that they are clean, modern, and usable.
-- **Timeframe**: The project must be reasonably built within the given timeframe. The judgement of the jury will be final in this.
-- **Acknowledgement/Credits**:  If you are using existing code, make sure you credit it. If the third party source has certain licensing requirements which is either broken by your license or is not respected, the submission may be disqualified.
 
-Note that the judging process might ask for your source code to evaluate fairness of the submission. 
+See [[Judging Process]].
 
 ## How to Participate
 Please refer to the [Application Process](https://github.com/razorpay/ftx-hackathon/wiki/Application-Process) for details
