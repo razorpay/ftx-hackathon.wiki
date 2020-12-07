@@ -3,5 +3,5 @@ Ideas list -
 - Weight loss  rewards - whenever you record a weight, you receive x amount from a pre decided source. Maybe a first about set aside
 - Simple Splitwise - ask people how much you are owed, now 
 - P2P lending using payments + payouts. 
-- razorpay + nfc android app(not sure if its already there)
+- razorpay + nfc android app
 - A Digital Piggy Bank.
