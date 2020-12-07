@@ -17,4 +17,4 @@ Yes. Feel free to discuss, solicit ideas, seek collaborations, and build teams h
 Please refer to the [Submission Guidelines](https://github.com/razorpay/ftx-hackathon/wiki/Submission-Guidelines) page. 
 
 ## I have more questions
-Please post your questions on the public slack channel(@nemo, please add here)
+Please post your questions on the [`#help` Slack channel here](https://join.slack.com/t/ftxhackathon/shared_invite/zt-j1s665id-t~jnfWXToFDuFl8fkyf_xA)
