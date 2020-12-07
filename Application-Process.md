@@ -10,7 +10,7 @@ The hackathon is hosted on Devfolio at [ftx-hackathon.devfolio.co](https://ftx-h
 1. Post your submission before the hackathon closes. 
 2. The submission must be in english and include a 3 minute demo video of the hack.
 3. See [[Submission Guidelines]] for more details.
-4. Make sure your submissions are done by 13th December 12pm IST.
+4. Make sure your submissions are done by 13th December 12pm IST (noon)
 
 ## After the Hackathon
 
