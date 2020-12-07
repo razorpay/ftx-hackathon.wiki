@@ -13,3 +13,12 @@
 No, there is no mandatory theme for the Hackathon - feel free to create anything as long as it fits within the [[Submission Guidelines]].
 
 Remember, the more innovative the idea - the better your chances of winning are.
+
+## Submission related notes:
+
+1. Both hardware and software hacks are welcome.
+2. All development must happen during the hackathon timeframe
+3. Please keep track of development activity during the hackathon, and make incremental commits. The source code may be required as part of the judging process.
+4. The hack must use atleast Razorpay API. We have a ton of interesting APIs, all documented at [razorpay.com/docs](https://razorpay.com/docs).
+5. The submission must be in english
+6. The video must be <3 minutes in length.
