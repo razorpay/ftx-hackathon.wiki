@@ -1,1 +1,16 @@
-The hackathon is hosted on Devfolio at [ftx-hackathon.devfolio.co](https://ftx-hackathon.devfolio.co/). Once you've signed up on the platform, you will need to post your submission before the hackathon closes. The submission must be in english and include a 3 minute demo video of the hack.
+The hackathon is hosted on Devfolio at [ftx-hackathon.devfolio.co](https://ftx-hackathon.devfolio.co/). 
+
+## Before the Hackathon
+
+1. Make sure you've signed up for the [Hackathon](https://ftx-hackathon.devfolio.co/) as a 2-5 member team. Individual applications will be rejected.
+2. Read through the [Hackathon Wiki](https://github.com/razorpay/ftx-hackathon/wiki) and make sure you understand all the rules. If you have any questions, reach out to us on Slack.
+
+## During the Hackathon
+
+1. Post your submission before the hackathon closes. 
+2. The submission must be in english and include a 3 minute demo video of the hack.
+3. See [[Submission Guidelines]] for more details.
+
+## After the Hackathon
+
+Sit tight as we judge each submission. The hackathon winners will be announced at Razorpay FTX.
