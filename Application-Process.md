@@ -14,4 +14,4 @@ The hackathon is hosted on Devfolio at [ftx-hackathon.devfolio.co](https://ftx-h
 
 ## After the Hackathon
 
-Sit tight as we judge each submission. The hackathon winners will be announced at Razorpay FTX.
+Sit tight as we judge each submission. The hackathon winners will be announced at Razorpay FTX. All participants will be receiving a ticket for Razorpay FTX in their email once the hackathon ends.
