@@ -10,7 +10,7 @@ Welcome to the ftx-hackathon wiki! To join the hackathon, visit https://ftx-hack
 ## Rules in a nutshell
 1. All code must be written during the course of the event.
 2. Your Project must have requisite licenses as applicable and deemed usage by you/your team. (TODO)
-3. You can participate in groups of upto 4 people. The minimum team size is 2.
+3. You can participate in groups of upto 5 people. The minimum team size is 2.
 4. The cash prize will be split among winners.
 5. You must abide by the [hackathon's Code of Conduct](https://devfolio.co/code-of-conduct).
 
