@@ -1,4 +1,4 @@
-All of our APIs are documented at https://razorpay.com/docs. Some additional notes are below:
+All of our APIs are documented at https://razorpay.com/docs. Take a look at the various APIs there. Some interesting APIs that you can use to build on are below:
 
 ## Razorpay OAuth and Partner APIs
 
@@ -20,8 +20,6 @@ We offer various payment integrations. See the list at https://razorpay.com/docs
 - https://razorpay.com/docs/payment-gateway/web-integration/hosted/
 - [Payment Methods](https://razorpay.com/docs/payment-gateway/payment-methods/) and [Transaction Limits](https://razorpay.com/docs/payment-gateway/payment-methods/transaction-limits/)
 - [Server to Server Payment APIs](https://razorpay.com/docs/payment-gateway/s2s-integration/json/v2/) that lets you accept payment details directly.
-
-
 
 ## Subscriptions
 
