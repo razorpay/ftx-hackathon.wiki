@@ -4,9 +4,10 @@
 - Extending and improving an existing Razorpay APIs, SDKs or integrations and plugins (e.g. Can we power interesting payment analytics solutions on razorpay magento integration) (@nemo, please check if this is even acceptable)
 
 ## What you should not work on
+
 - Something that doesn't use Razorpay APIs.
-- Payment acceptance integrations.
-- Token usage of Razorpay APIs.
+- Payment acceptance integrations. Creating an e-commerce website that lets you pay for products is not innovation.
+- Token usage of Razorpay APIs. Something that feels like you put the API on top of a completely different product.
 - Anything that goes against the [Razorpay Terms of Service](https://razorpay.com/terms/)
 
 ## Is there a theme
