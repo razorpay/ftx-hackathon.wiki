@@ -21,6 +21,12 @@ We offer various payment integrations. See the list at https://razorpay.com/docs
 - [Payment Methods](https://razorpay.com/docs/payment-gateway/payment-methods/) and [Transaction Limits](https://razorpay.com/docs/payment-gateway/payment-methods/transaction-limits/)
 - [Server to Server Payment APIs](https://razorpay.com/docs/payment-gateway/s2s-integration/json/v2/) that lets you accept payment details directly.
 
+## Route
+
+Using Razorpay Route you can collect the charge of your payouts from different stakeholders on a single platform. Also, you can split payments between various third parties, sellers or bank accounts and manage settlements, refunds, and reconciliations. This solution is suitable for the businesses that disburse payments in a one-to-many model.
+
+Special Mention: https://razorpay.com/docs/route/api/account-apis-beta/ to manage your Linked Accounts via the API.
+
 ## Subscriptions
 
 Razorpay Subscriptions provides you with a platform to set up and manage recurring payments. See https://razorpay.com/docs/subscriptions/ for API details.
@@ -28,6 +34,8 @@ Razorpay Subscriptions provides you with a platform to set up and manage recurri
 ## RazorpayX
 
 See https://razorpay.com/docs/razorpayx/
+
+If you are using RazorpayX, certain APIs (Payout Links for eg) will not be available in test mode. The list of usable APIs in test mode is at https://razorpay.com/docs/razorpayx/test-mode/
 
 ## Mobile
 
