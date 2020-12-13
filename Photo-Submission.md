@@ -7,7 +7,7 @@ Send us your photos to <photo-submissions-aaaac2od24bvovm7a4qwk73saa@ftxhackatho
 
 ## Privacy
 
-- Razorpay may use these photos publicly on various social media channels.
+- Razorpay may use these photo submissions publicly on various social media channels.
 - The Razorpay privacy policy applies additionally: https://razorpay.com/privacy
 
 ## Prizes
