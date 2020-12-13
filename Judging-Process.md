@@ -1,10 +1,11 @@
 Please ensure that your submission is complete, and includes a video (max 3 minute duration) before the hackathon closes. The judging process will take a week and the winners will be announced on the [Razorpay FTX website](https://razorpay.com/ftx/).
 
 ## Evaluation
-- **Submission** : A well written submission and video demo are important. These will determine the first round of elimination. Before your demo is reviewed, the quality of your submission will be. Please be concise in explaining what your project does and how to use it. Please ensure to restrict your video demo to not more than 3 mins/per submission.
-- **Completeness** : The product/application should be complete and working. If hosted on a cloud platform, please provide appropriate links as part of the submission. If it's a desktop app, that needs to be installed, please ensure all of this is mentioned as part of the submission (with specific instructions on the operating system / hardware etc).
-- **Design and Aesthetics** : If you are creating a user interface as part of your product, try and ensure that they are clean, modern, and usable.
-- **Innovation** : We would like to see how innovative your solution is. 
+- **Submission** : A well written submission and video demo are important. Please be concise in explaining what your project does and how to use it. Please ensure to restrict your video demo to not more than 3 mins/per submission.
+- **Completeness** : Does the hack do everything it is supposed to? Does it look like an MVP? Are there too many unfinished features? Too few to be called a MVP?
+- **Design and Aesthetics** : If you are creating a user interface as part of your product, try and ensure that they are clean, modern, and usable. Look at the UX as well - does it seem obvious?
+- **Innovation** : We would like to see how innovative your solution is. An e-commerce store built on top of Razorpay APIs is not innovative, for eg. Are there interesting ideas in there?
+- **Impact** : Is this gonna make an impact?
 - **Timeframe**: The project must be reasonably built within the given timeframe. The judgement of the jury will be final in this.
 - **Acknowledgement/Credits**:  If you are using existing code, make sure you credit it. If the third party source has certain licensing requirements which is either broken by your usage or is not respected, the submission may be disqualified.
 - **Technical Complexity**: Be able to explain the technical complexity of your project. 
