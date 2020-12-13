@@ -4,6 +4,7 @@ Send us your photos to <photo-submissions-aaaac2od24bvovm7a4qwk73saa@ftxhackatho
 
 - Photos of all kinds are welcome - with or without you, coding on the hack, or discussing ideas with your team..
 - Photos must be original. You may submit maximum 5 photos per team.
+- Submissions are open till 1800 13th December IST.
 
 ## Privacy
 
