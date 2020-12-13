@@ -7,7 +7,7 @@ Please ensure that your submission is complete, and includes a video (max 3 minu
 - **Innovation** : We would like to see how innovative your solution is. 
 - **Timeframe**: The project must be reasonably built within the given timeframe. The judgement of the jury will be final in this.
 - **Acknowledgement/Credits**:  If you are using existing code, make sure you credit it. If the third party source has certain licensing requirements which is either broken by your usage or is not respected, the submission may be disqualified.
-- ** Technical Complexity **: Be able to explain the technical complexity of your project. 
+- **Technical Complexity**: Be able to explain the technical complexity of your project. 
 
 ## Judging Process
 As mentioned in the [Hackathon Rules](https://github.com/razorpay/ftx-hackathon/wiki#timing) all submissions should be sent in by 13th December 1200 IST, 2020. Due to the overwhelming participation, we will have 2 levels of judging: 
